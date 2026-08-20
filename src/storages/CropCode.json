@@ -1,0 +1,296 @@
+[
+  {
+    "id": "dendrobium-2026-001",
+    "cropName": "石斛组培苗",
+    "title": "石斛组培单向数据采集溯源码",
+    "slogan": "组培数据采集 · 环境监测 · 批次追溯",
+    "batch": "SH-ZP-2026-001",
+    "area": "智能组培实训区 A01",
+    "harvestBatch": "2026 年第 1 批移栽苗",
+    "report": "培养基与污染检测合格",
+    "certification": "课程实训样本",
+    "updatedAt": "2026-07-15",
+    "environment": {
+      "airTemperature": "25.5℃",
+      "airHumidity": "82%",
+      "light": "18600 lux",
+      "soilPh": "6.4"
+    },
+    "operations": [
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "遮阳网控制",
+        "detail": "光照超标，边缘节点自动展开遮阳网"
+      },
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "农药喷洒",
+        "detail": "巡检发现病虫害风险，人工完成定点农药喷洒并上传作业记录"
+      },
+      {
+        "date": "2026-07-10",
+        "time": "",
+        "name": "传感器巡检",
+        "detail": "完成环境采集节点巡检，校对温湿度与光照数据"
+      },
+      {
+        "date": "2026-06-28",
+        "time": "",
+        "name": "培养环境采集",
+        "detail": "单向采集温湿度与光照数据，写入溯源记录"
+      },
+      {
+        "date": "2026-06-18",
+        "time": "",
+        "name": "无菌状态复核",
+        "detail": "抽查培养瓶状态，未发现污染样本"
+      }
+    ],
+    "edgeNode": {
+      "code": "LC-Edge-SH-2026-01",
+      "students": "张颖、陈申",
+      "strategy": "定时采集，异常阈值提醒",
+      "latency": "112ms"
+    },
+    "traceScores": [
+      {
+        "label": "环境稳定",
+        "value": 94
+      },
+      {
+        "label": "数据完整",
+        "value": 92
+      },
+      {
+        "label": "批次可信",
+        "value": 96
+      }
+    ],
+    "brand": {
+      "origin": "浙江农科院课程示范基地",
+      "purchaseText": "查看石斛组培样本记录",
+      "likes": 286
+    }
+  },
+  {
+    "id": "grape-2026-001",
+    "cropName": "葡萄育苗",
+    "title": "葡萄育苗双向通信控制溯源码",
+    "slogan": "远程控制 · 阈值联动 · 育苗追溯",
+    "batch": "PT-YM-2026-002",
+    "area": "葡萄育苗温室 B03",
+    "harvestBatch": "2026 年明前育苗批次",
+    "report": "苗情抽检合格",
+    "certification": "双向通信控制样本",
+    "updatedAt": "2026-07-15",
+    "environment": {
+      "airTemperature": "25.5℃",
+      "airHumidity": "74%",
+      "light": "24100 lux",
+      "soilPh": "6.7"
+    },
+    "operations": [
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "遮阳网控制",
+        "detail": "光照超标，边缘节点自动展开遮阳网"
+      },
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "农药喷洒",
+        "detail": "巡检发现病虫害风险，人工完成定点农药喷洒并上传作业记录"
+      },
+      {
+        "date": "2026-07-09",
+        "time": "",
+        "name": "传感器巡检",
+        "detail": "完成环境采集节点巡检，校对温湿度与光照数据"
+      },
+      {
+        "date": "2026-06-27",
+        "time": "",
+        "name": "远程补光控制",
+        "detail": "平台下发补光策略，节点执行并回传状态"
+      },
+      {
+        "date": "2026-06-19",
+        "time": "",
+        "name": "水肥联动",
+        "detail": "土壤湿度低于阈值，系统联动滴灌 12 分钟"
+      }
+    ],
+    "edgeNode": {
+      "code": "LC-Edge-PT-2026-02",
+      "students": "吴知昊、戴钱源",
+      "strategy": "平台指令下发，节点回执确认",
+      "latency": "138ms"
+    },
+    "traceScores": [
+      {
+        "label": "通信稳定",
+        "value": 91
+      },
+      {
+        "label": "控制闭环",
+        "value": 93
+      },
+      {
+        "label": "苗情记录",
+        "value": 90
+      }
+    ],
+    "brand": {
+      "origin": "智慧温室课程示范区",
+      "purchaseText": "查看葡萄育苗控制记录",
+      "likes": 241
+    }
+  },
+  {
+    "id": "orange-2026-001",
+    "cropName": "蜜橘保果",
+    "title": "蜜橘保果多端协同溯源码",
+    "slogan": "多端协同 · 保果监测 · 品质追溯",
+    "batch": "MJ-BG-2026-003",
+    "area": "蜜橘保果示范园 C02",
+    "harvestBatch": "2026 年夏梢保果批次",
+    "report": "果园巡检合格",
+    "certification": "多端协同应用样本",
+    "updatedAt": "2026-07-15",
+    "environment": {
+      "airTemperature": "25.5℃",
+      "airHumidity": "69%",
+      "light": "31800 lux",
+      "soilPh": "6.1"
+    },
+    "operations": [
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "遮阳网控制",
+        "detail": "光照超标，边缘节点自动展开遮阳网"
+      },
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "农药喷洒",
+        "detail": "巡检发现病虫害风险，人工完成定点农药喷洒并上传作业记录"
+      },
+      {
+        "date": "2026-07-08",
+        "time": "",
+        "name": "传感器巡检",
+        "detail": "完成环境采集节点巡检，校对温湿度与光照数据"
+      },
+      {
+        "date": "2026-06-26",
+        "time": "",
+        "name": "多端巡检同步",
+        "detail": "移动端、平台端同步上传保果观察记录"
+      },
+      {
+        "date": "2026-06-17",
+        "time": "",
+        "name": "病虫害预警",
+        "detail": "叶面异常图片已标记，建议人工二次确认"
+      }
+    ],
+    "edgeNode": {
+      "code": "LC-Edge-MJ-2026-03",
+      "students": "林可欣、冯羿博",
+      "strategy": "移动端采集，平台端协同复核",
+      "latency": "156ms"
+    },
+    "traceScores": [
+      {
+        "label": "协同效率",
+        "value": 89
+      },
+      {
+        "label": "保果记录",
+        "value": 87
+      },
+      {
+        "label": "风险响应",
+        "value": 84
+      }
+    ],
+    "brand": {
+      "origin": "蜜橘保果课程示范园",
+      "purchaseText": "查看蜜橘保果协同记录",
+      "likes": 198
+    }
+  },
+  {
+    "id": "tea-2026-longjing-001",
+    "cropName": "龙井茶树",
+    "title": "龙井茶树物联网养护溯源码",
+    "slogan": "茶叶 · 物联 · 溯源 · 慧农",
+    "batch": "LJ-YH-2026-004",
+    "area": "龙井村核心产区",
+    "harvestBatch": "2026 明前头采",
+    "report": "农残检测报告合格",
+    "certification": "浙江农科院数智赋能样本",
+    "updatedAt": "2026-07-15",
+    "environment": {
+      "airTemperature": "25.5℃",
+      "airHumidity": "76%",
+      "light": "28500 lux",
+      "soilPh": "6.2"
+    },
+    "operations": [
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "遮阳网控制",
+        "detail": "光照超标，边缘节点自动展开遮阳网"
+      },
+      {
+        "date": "2026-07-15",
+        "time": "",
+        "name": "农药喷洒",
+        "detail": "巡检发现病虫害风险，人工完成定点农药喷洒并上传作业记录"
+      },
+      {
+        "date": "2026-07-07",
+        "time": "",
+        "name": "传感器巡检",
+        "detail": "完成环境采集节点巡检，校对温湿度与光照数据"
+      },
+      {
+        "date": "2026-06-25",
+        "time": "",
+        "name": "智能灌溉",
+        "detail": "土壤湿度低于阈值，系统自动启动滴灌 15 分钟"
+      }
+    ],
+    "edgeNode": {
+      "code": "LC-Edge-2024-01",
+      "students": "李睿杰、吴知昊",
+      "strategy": "阈值触发，延时去抖",
+      "latency": "128ms"
+    },
+    "traceScores": [
+      {
+        "label": "养护闭环",
+        "value": 96
+      },
+      {
+        "label": "品质追溯",
+        "value": 95
+      },
+      {
+        "label": "节点响应",
+        "value": 94
+      }
+    ],
+    "brand": {
+      "origin": "龙井茶产地政府背书 · 浙江农科院",
+      "purchaseText": "查看同款溯源好茶",
+      "likes": 312
+    }
+  }
+]

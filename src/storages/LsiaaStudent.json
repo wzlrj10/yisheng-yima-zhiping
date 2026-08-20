@@ -1,0 +1,212 @@
+[
+  {
+    "id": "1",
+    "className": "物联2401",
+    "name": "王锦福",
+    "groupId": "1",
+    "avatar": "/qrcodes/student-1.png"
+  },
+  {
+    "id": "2",
+    "className": "物联2401",
+    "name": "徐文翔",
+    "groupId": "1",
+    "avatar": "/qrcodes/student-2.png"
+  },
+  {
+    "id": "3",
+    "className": "物联2401",
+    "name": "徐展鹏",
+    "groupId": "1",
+    "avatar": "/qrcodes/student-3.png"
+  },
+  {
+    "id": "4",
+    "className": "物联2401",
+    "name": "闵宗旭",
+    "groupId": "1",
+    "avatar": "/qrcodes/student-4.png"
+  },
+  {
+    "id": "5",
+    "className": "物联2401",
+    "name": "白紫徽",
+    "groupId": "1",
+    "avatar": "/qrcodes/student-5.png"
+  },
+  {
+    "id": "6",
+    "className": "物联2401",
+    "name": "冯羿博",
+    "groupId": "2",
+    "avatar": "/qrcodes/student-6.png"
+  },
+  {
+    "id": "7",
+    "className": "物联2401",
+    "name": "江毅",
+    "groupId": "2",
+    "avatar": "/qrcodes/student-7.png"
+  },
+  {
+    "id": "8",
+    "className": "物联2401",
+    "name": "陈江涛",
+    "groupId": "2",
+    "avatar": "/qrcodes/student-8.png"
+  },
+  {
+    "id": "9",
+    "className": "物联2401",
+    "name": "林可欣",
+    "groupId": "2",
+    "avatar": "/qrcodes/student-9.png"
+  },
+  {
+    "id": "10",
+    "className": "物联2401",
+    "name": "李昊",
+    "groupId": "2",
+    "avatar": "/qrcodes/student-10.png"
+  },
+  {
+    "id": "11",
+    "className": "物联2401",
+    "name": "李睿杰",
+    "groupId": "3",
+    "avatar": "/qrcodes/student-11.png"
+  },
+  {
+    "id": "12",
+    "className": "物联2401",
+    "name": "戴钱源",
+    "groupId": "3",
+    "avatar": "/qrcodes/student-12.png"
+  },
+  {
+    "id": "13",
+    "className": "物联2401",
+    "name": "吴知昊",
+    "groupId": "3",
+    "avatar": "/qrcodes/student-13.png"
+  },
+  {
+    "id": "14",
+    "className": "物联2401",
+    "name": "杨天溢",
+    "groupId": "3",
+    "avatar": "/qrcodes/student-14.png"
+  },
+  {
+    "id": "15",
+    "className": "物联2401",
+    "name": "何雨霏",
+    "groupId": "3",
+    "avatar": "/qrcodes/student-15.png"
+  },
+  {
+    "id": "16",
+    "className": "物联2401",
+    "name": "李昌润",
+    "groupId": "4",
+    "avatar": "/qrcodes/student-16.png"
+  },
+  {
+    "id": "17",
+    "className": "物联2401",
+    "name": "黄恩慈",
+    "groupId": "4",
+    "avatar": "/qrcodes/student-17.png"
+  },
+  {
+    "id": "18",
+    "className": "物联2401",
+    "name": "陈佳欣",
+    "groupId": "4",
+    "avatar": "/qrcodes/student-18.png"
+  },
+  {
+    "id": "19",
+    "className": "物联2401",
+    "name": "徐文轩",
+    "groupId": "4",
+    "avatar": "/qrcodes/student-19.png"
+  },
+  {
+    "id": "20",
+    "className": "物联2401",
+    "name": "陈翔宇",
+    "groupId": "4",
+    "avatar": "/qrcodes/student-20.png"
+  },
+  {
+    "id": "21",
+    "className": "物联2401",
+    "name": "李益文",
+    "groupId": "5",
+    "avatar": "/qrcodes/student-21.png"
+  },
+  {
+    "id": "22",
+    "className": "物联2401",
+    "name": "王赢磊",
+    "groupId": "5",
+    "avatar": "/qrcodes/student-22.png"
+  },
+  {
+    "id": "23",
+    "className": "物联2401",
+    "name": "王维波",
+    "groupId": "5",
+    "avatar": "/qrcodes/student-23.png"
+  },
+  {
+    "id": "24",
+    "className": "物联2401",
+    "name": "赵安美",
+    "groupId": "5",
+    "avatar": "/qrcodes/student-24.png"
+  },
+  {
+    "id": "25",
+    "className": "物联2401",
+    "name": "李子贤",
+    "groupId": "5",
+    "avatar": "/qrcodes/student-25.png"
+  },
+  {
+    "id": "26",
+    "className": "物联2401",
+    "name": "张颖",
+    "groupId": "6",
+    "avatar": "/qrcodes/student-26.png"
+  },
+  {
+    "id": "27",
+    "className": "物联2401",
+    "name": "陈申",
+    "groupId": "6",
+    "avatar": "/qrcodes/student-27.png"
+  },
+  {
+    "id": "28",
+    "className": "物联2401",
+    "name": "林嘉成",
+    "groupId": "6",
+    "avatar": "/qrcodes/student-28.png"
+  },
+  {
+    "id": "29",
+    "className": "物联2401",
+    "name": "苏渝杰",
+    "groupId": "6",
+    "avatar": "/qrcodes/student-29.png"
+  },
+  {
+    "id": "30",
+    "className": "物联2401",
+    "name": "杨博翔",
+    "groupId": "6",
+    "avatar": "/qrcodes/student-30.png"
+  }
+]
