@@ -19,3 +19,7 @@ npm run build
 推送到 `main` 分支后，GitHub Actions 会自动构建并发布静态站点。发布地址为：
 
 `https://wzlrj10.github.io/yisheng-yima-zhiping/`
+
+## 许可证
+
+本项目中由项目作者拥有授权权利的应用代码和项目文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。本许可不覆盖 `public/` 下的课程材料、图片、头像、二维码、团队作品及其他素材；第三方依赖和材料沿用各自的许可。
